@@ -1,0 +1,13 @@
+/* import for roboto font */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    text-align: center;
+}
+
+.container {
+    margin: 50px auto;
+    justify-content: center;
+    flex-wrap: wrap;
+    display: flex;
+}
