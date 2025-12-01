@@ -3,6 +3,12 @@
 
 body {
     text-align: center;
+    font-family: 'Roboto';
+}
+
+.btn {
+    background-color: aliceblue;
+    border-radius: 5px;
 }
 
 .container {
